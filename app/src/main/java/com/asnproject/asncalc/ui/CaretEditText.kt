@@ -44,8 +44,8 @@ class CaretEditText @JvmOverloads constructor(
 
     /** Jenis gerakan kursor; menentukan arah geser, regangan vertikal, dan lama animasi. */
     enum class Kick(val nudgeDp: Float, val stretch: Float, val boostDp: Float, val durationMs: Long) {
-        ADD(-5f, 0.18f, 0.5f, 170L),
-        DELETE(5f, -0.16f, 0f, 170L),
+        ADD(-1.5f, 0.05f, 0f, 120L),
+        DELETE(1.5f, -0.05f, 0f, 120L),
         RESULT(0f, 0.10f, 1f, 220L),
         COMMIT(0f, 0.35f, 1.5f, 260L),
         REJECT(6f, 0f, 0f, 280L)

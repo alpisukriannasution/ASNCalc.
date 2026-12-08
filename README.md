@@ -6,7 +6,7 @@ Saya mengembangkan ASN Calc. sebagai *custom build* dari [OpenCalc](https://gith
 
 | | |
 |---|---|
-| Versi | 1.2 Final (versionCode 3) |
+| Versi | 1.2.1 Final (versionCode 4) |
 | Pengembang | Alpi Sukrian Nasution, ASN Project |
 | Package | `com.asnproject.asncalc` |
 | Android | minimum 8.0 (API 26); compileSdk dan targetSdk 35 |
