@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="key_gap">@dimen/asn_space_s</dimen>
+    <dimen name="box_gap">@dimen/asn_space_s</dimen>
+    <dimen name="keypad_padding_h">@dimen/asn_space_m</dimen>
+    <dimen name="keypad_padding_v">@dimen/asn_space_m</dimen>
+    <dimen name="key_text_size">@dimen/asn_text_headline_m</dimen>
+    <dimen name="key_action_text_size">@dimen/asn_text_title_m</dimen>
+    <dimen name="input_text_max">@dimen/asn_text_headline_l</dimen>
+    <dimen name="input_text_min">@dimen/asn_text_title_l</dimen>
+    <dimen name="result_text_max">@dimen/asn_text_title_l</dimen>
+    <dimen name="result_text_min">@dimen/asn_text_title_m</dimen>
+</resources>

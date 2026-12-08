@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/asn_bg_base"
+    android:orientation="vertical"
+    tools:context=".MainActivity"
+    tools:ignore="HardcodedText">
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/keypad_padding_h"
+        android:layout_marginTop="@dimen/box_gap"
+        android:layout_marginRight="@dimen/keypad_padding_h"
+        android:fontFamily="@font/manrope_bold"
+        android:gravity="start|center_vertical"
+        android:includeFontPadding="false"
+        android:text="@string/title_calculator"
+        android:textColor="@color/asn_text_primary"
+        android:textSize="@dimen/title_text_size"
+        android:accessibilityHeading="true" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="2"
+        android:layout_marginLeft="@dimen/keypad_padding_h"
+        android:layout_marginTop="@dimen/box_gap"
+        android:layout_marginRight="@dimen/keypad_padding_h"
+        android:layout_marginBottom="@dimen/box_gap"
+        android:gravity="bottom"
+        android:orientation="vertical"
+        android:paddingTop="@dimen/asn_space_s"
+        android:paddingBottom="@dimen/asn_space_l">
+
+        <com.asnproject.asncalc.ui.CaretEditText
+            android:id="@+id/input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@null"
+            android:fontFamily="@font/manrope_bold"
+            android:fontFeatureSettings="tnum"
+            android:gravity="end|center_vertical"
+            android:importantForAutofill="no"
+            android:includeFontPadding="false"
+            android:inputType="textNoSuggestions"
+            android:letterSpacing="-0.014"
+            android:maxLines="1"
+            android:paddingTop="@dimen/asn_space_xs"
+            android:paddingBottom="@dimen/asn_space_xs"
+            android:scrollHorizontally="true"
+            android:textColor="@color/asn_text_primary"
+            android:textCursorDrawable="@drawable/asn_cursor"
+            android:textSize="@dimen/input_text_max"
+            tools:ignore="LabelFor,TextFields,Autofill" />
+
+        <TextView
+            android:id="@+id/result"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/asn_space_l"
+            android:ellipsize="end"
+            android:fontFamily="@font/manrope_semibold"
+            android:fontFeatureSettings="tnum"
+            android:gravity="end|center_vertical"
+            android:includeFontPadding="false"
+            android:minHeight="@dimen/asn_touch_min"
+            android:maxLines="1"
+            android:textColor="@color/asn_text_secondary"
+            android:textSize="@dimen/result_text_max" />
+    </LinearLayout>
+
+    <com.asnproject.asncalc.ui.KeypadLayout
+        android:id="@+id/keypad"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="3"
+        android:background="@drawable/keypad_bg"
+        android:paddingLeft="@dimen/keypad_padding_h"
+        android:paddingTop="@dimen/keypad_padding_v"
+        android:paddingRight="@dimen/keypad_padding_h"
+        android:paddingBottom="@dimen/keypad_padding_v"
+        app:columns="4"
+        app:gap="@dimen/key_gap">
+
+        <TextView
+            android:id="@+id/clear"
+            style="@style/Key.Clear"
+            android:contentDescription="@string/clear_desc"
+            android:tag="clear"
+            android:text="@string/clear" />
+        <TextView
+            android:id="@+id/parens"
+            style="@style/Key.Operator"
+            android:contentDescription="@string/parentheses_desc"
+            android:tag="parens"
+            android:text="@string/parentheses" />
+        <TextView
+            android:id="@+id/percent"
+            style="@style/Key.Operator"
+            android:contentDescription="@string/percent_desc"
+            android:tag="%"
+            android:text="@string/percent" />
+        <TextView
+            android:id="@+id/divide"
+            style="@style/Key.Operator"
+            android:contentDescription="@string/divide_desc"
+            android:tag="÷"
+            android:text="@string/divide" />
+        <TextView
+            android:id="@+id/k7"
+            style="@style/Key"
+            android:tag="7"
+            android:text="7" />
+        <TextView
+            android:id="@+id/k8"
+            style="@style/Key"
+            android:tag="8"
+            android:text="8" />
+        <TextView
+            android:id="@+id/k9"
+            style="@style/Key"
+            android:tag="9"
+            android:text="9" />
+        <TextView
+            android:id="@+id/multiply"
+            style="@style/Key.Operator"
+            android:contentDescription="@string/multiply_desc"
+            android:tag="×"
+            android:text="@string/multiply" />
+        <TextView
+            android:id="@+id/k4"
+            style="@style/Key"
+            android:tag="4"
+            android:text="4" />
+        <TextView
+            android:id="@+id/k5"
+            style="@style/Key"
+            android:tag="5"
+            android:text="5" />
+        <TextView
+            android:id="@+id/k6"
+            style="@style/Key"
+            android:tag="6"
+            android:text="6" />
+        <TextView
+            android:id="@+id/subtract"
+            style="@style/Key.Operator"
+            android:contentDescription="@string/subtract_desc"
+            android:tag="-"
+            android:text="@string/subtract" />
+        <TextView
+            android:id="@+id/k1"
+            style="@style/Key"
+            android:tag="1"
+            android:text="1" />
+        <TextView
+            android:id="@+id/k2"
+            style="@style/Key"
+            android:tag="2"
+            android:text="2" />
+        <TextView
+            android:id="@+id/k3"
+            style="@style/Key"
+            android:tag="3"
+            android:text="3" />
+        <TextView
+            android:id="@+id/add"
+            style="@style/Key.Operator"
+            android:contentDescription="@string/add_desc"
+            android:tag="+"
+            android:text="@string/add" />
+        <TextView
+            android:id="@+id/k0"
+            style="@style/Key"
+            android:tag="0"
+            android:text="0" />
+        <TextView
+            android:id="@+id/point"
+            style="@style/Key"
+            android:contentDescription="@string/point_desc"
+            android:tag="point"
+            android:text="." />
+        <ImageView
+            android:id="@+id/backspace"
+            style="@style/Key"
+            android:contentDescription="@string/backspace_desc"
+            android:scaleType="center"
+            android:src="@drawable/asn_ic_backspace"
+            android:tag="backspace"
+            android:tint="@color/asn_text_primary" />
+        <TextView
+            android:id="@+id/equals"
+            style="@style/Key.Equals"
+            android:contentDescription="@string/equals_desc"
+            android:tag="equals"
+            android:text="@string/equals" />
+    </com.asnproject.asncalc.ui.KeypadLayout>
+</LinearLayout>

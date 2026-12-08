@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ASN Calc.</string>
+    <string name="title_calculator">Kalkulator</string>
+
+    <string name="clear" translatable="false">AC</string>
+    <string name="parentheses" translatable="false">( )</string>
+    <string name="percent" translatable="false">%</string>
+    <string name="divide" translatable="false">÷</string>
+    <string name="multiply" translatable="false">×</string>
+    <string name="subtract" translatable="false">−</string>
+    <string name="add" translatable="false">+</string>
+    <string name="equals" translatable="false">=</string>
+
+    <string name="backspace_desc">Hapus satu karakter</string>
+    <string name="clear_desc">Hapus semua</string>
+    <string name="parentheses_desc">Tanda kurung</string>
+    <string name="percent_desc">Persen</string>
+    <string name="point_desc">Tanda desimal</string>
+    <string name="divide_desc">Bagi</string>
+    <string name="multiply_desc">Kali</string>
+    <string name="subtract_desc">Kurang</string>
+    <string name="add_desc">Tambah</string>
+    <string name="equals_desc">Sama dengan</string>
+
+    <string name="division_by_0">Tidak dapat membagi dengan 0</string>
+    <string name="syntax_error">Format tidak valid</string>
+    <string name="value_too_large">Nilai terlalu besar</string>
+    <string name="clip_label">Hasil perhitungan</string>
+    <string name="result_copied">Hasil disalin</string>
+</resources>

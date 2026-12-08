@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="asn_bg_base">#121315</color>
+    <color name="asn_bg_secondary">#17181B</color>
+    <color name="asn_surface_2">#222328</color>
+    <color name="asn_surface_3">#2A2B31</color>
+    <color name="asn_surface_overlay">#303137</color>
+    <color name="asn_text_primary">#E8E9EC</color>
+    <color name="asn_text_secondary">#A6A8B0</color>
+    <color name="asn_text_on_accent">#16171A</color>
+    <color name="asn_accent">#C9CCD6</color>
+    <color name="asn_link">#AEB4C6</color>
+    <color name="asn_selection_highlight">#668E93A3</color>
+    <color name="asn_error">#D98383</color>
+    <color name="asn_state_pressed">#24E8E9EC</color>
+</resources>
