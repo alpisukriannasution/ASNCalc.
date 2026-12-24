@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ikon peluncur dalam bentuk vektor agar splash screen tajam di semua kerapatan layar. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="@color/asn_chip"
+        android:pathData="M44.07,30.33H63.93A7,7 0 0 1 70.93,37.33V70.67A7,7 0 0 1 63.93,77.67H44.07A7,7 0 0 1 37.07,70.67V37.33A7,7 0 0 1 44.07,30.33Z" />
+    <path
+        android:fillColor="@color/asn_ink"
+        android:pathData="M44.75,35.5H63.25A3.25,3.25 0 0 1 66.5,38.75V41.75A3.25,3.25 0 0 1 63.25,45H44.75A3.25,3.25 0 0 1 41.5,41.75V38.75A3.25,3.25 0 0 1 44.75,35.5ZM41.5,51.75a3.5,3.5 0 1 0 7.0,0a3.5,3.5 0 1 0 -7.0,0ZM50.5,51.75a3.5,3.5 0 1 0 7.0,0a3.5,3.5 0 1 0 -7.0,0ZM59.5,51.75a3.5,3.5 0 1 0 7.0,0a3.5,3.5 0 1 0 -7.0,0ZM41.5,60.75a3.5,3.5 0 1 0 7.0,0a3.5,3.5 0 1 0 -7.0,0ZM50.5,60.75a3.5,3.5 0 1 0 7.0,0a3.5,3.5 0 1 0 -7.0,0ZM59.5,60.75a3.5,3.5 0 1 0 7.0,0a3.5,3.5 0 1 0 -7.0,0ZM41.5,70a3.5,3.5 0 1 0 7.0,0a3.5,3.5 0 1 0 -7.0,0ZM50.5,70a3.5,3.5 0 1 0 7.0,0a3.5,3.5 0 1 0 -7.0,0ZM59.5,70a3.5,3.5 0 1 0 7.0,0a3.5,3.5 0 1 0 -7.0,0Z" />
+</vector>

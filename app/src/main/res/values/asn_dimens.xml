@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="asn_space_xs">4dp</dimen>
+    <dimen name="asn_space_s">8dp</dimen>
+    <dimen name="asn_space_m">12dp</dimen>
+    <dimen name="asn_space_l">16dp</dimen>
+    <dimen name="asn_margin_screen">16dp</dimen>
+    <dimen name="asn_touch_min">48dp</dimen>
+    <dimen name="asn_radius_m">16dp</dimen>
+    <dimen name="asn_radius_xl">28dp</dimen>
+    <dimen name="asn_radius_key">24dp</dimen>
+    <dimen name="asn_text_display">36sp</dimen>
+    <dimen name="asn_text_headline_l">28sp</dimen>
+    <dimen name="asn_text_headline_m">24sp</dimen>
+    <dimen name="asn_text_title_l">20sp</dimen>
+    <dimen name="asn_text_title_m">16sp</dimen>
+</resources>
