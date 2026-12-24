@@ -102,7 +102,11 @@ class MainActivity : AppCompatActivity() {
         input.requestFocus()
 
         if (savedInstanceState == null) {
-            Motion.reveal(root, listOf(findViewById(R.id.title), findViewById(R.id.display), keypad))
+            // Tipe View harus eksplisit: tanpa ini Kotlin menyimpulkan KeypadLayout untuk
+            // semua elemen daftar (karena keypad), lalu crash ArrayStoreException saat dibuka.
+            val title = findViewById<View>(R.id.title)
+            val display = findViewById<View>(R.id.display)
+            Motion.reveal(root, listOf<View>(title, display, keypad))
         }
     }
 
